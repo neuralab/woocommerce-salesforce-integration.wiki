@@ -1,6 +1,4 @@
-# Hooks
-
-Here is the preview of all the hooks in the plugin.
+Preview of all the hooks in the plugin.
 
 ## Models
 
